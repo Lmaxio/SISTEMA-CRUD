@@ -11,7 +11,7 @@ INSTRUCCIONES:
 4) Escribir "python PFI.py"
 
 ***Para ejecutar la aplicación se requiere tener PYTHON instalado.
-***La aplicación crea un archivo .bd automáticamente en la misma carpeta del archivo .py.
+***La aplicación crea un archivo .db automáticamente en la misma carpeta del archivo .py.
 
 _________________________________________________________________________________________________________________________________________________________________
 
@@ -28,4 +28,4 @@ INSTRUCTIONS:
 4) Write "python PFI.py"
 
 ***Having Python installed is a requirement.
-***The application automatically creates a .bd file in the same folder as the .py file.
+***The application automatically creates a .db file in the same folder as the .py file.
